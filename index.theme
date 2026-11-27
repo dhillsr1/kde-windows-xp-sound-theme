@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Windows XP
+Comment=Classic Windows XP sound theme for KDE Plasma
+Inherits=ocean
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo
