@@ -55,6 +55,8 @@ Remove the theme directory from your local sounds folder and switch back to **Oc
 rm -rf ~/.local/share/sounds/windows-xp
 ```
 
-## Disclaimer
+## Disclaimer & Note
 
 All original Windows XP audio assets are the property of Microsoft Corporation. This repository is created strictly for personal desktop customization and nostalgia purposes.
+
+> **Note:** This is my very first GitHub repository, created with the assistance of Gemini. Feel free to report any issues or suggest improvements if you spot any mistakes! :)
