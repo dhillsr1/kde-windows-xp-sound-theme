@@ -38,7 +38,7 @@ Classic Windows XP system sound theme converted to Ogg Vorbis (`.oga`) and mappe
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/dhillsr1/kde-windows-xp-sound-theme.git](https://github.com/dhillsr1/kde-windows-xp-sound-theme.git)
+   git clone https://github.com/dhillsr1/kde-windows-xp-sound-theme.git
    ```
 2. Copy the theme files into your local user sounds directory:
    ```bash
