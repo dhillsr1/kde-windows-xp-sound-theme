@@ -1,5 +1,7 @@
 # Windows XP Sound Theme for KDE Plasma
 
+![Assisted by Gemini](https://img.shields.io/badge/Assisted%20by-Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
+
 Classic Windows XP system sound theme converted to Ogg Vorbis (`.oga`) and mapped to the Freedesktop / KDE Plasma `ocean` sound theme specification.
 
 ## Features
